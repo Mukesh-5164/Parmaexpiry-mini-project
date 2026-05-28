@@ -1,0 +1,44 @@
+--- DATA INTEGRITY CHECK ---
+USERS (2):
+[
+  {
+    "id": "7158fc92-95a5-4e18-a9bc-4e986ad570db",
+    "email": "city.hospital@example.com",
+    "role": "hospital"
+  },
+  {
+    "id": "a242b803-0097-43d0-90e6-f98353a82bef",
+    "email": "asha.ngo@example.com",
+    "role": "ngo"
+  }
+]
+
+NGOS (1):
+[
+  {
+    "id": "2c908143-94ad-45f5-95bb-701238222199",
+    "user_id": "a242b803-0097-43d0-90e6-f98353a82bef",
+    "name": "Asha Healthcare Relief"
+  }
+]
+
+HOSPITALS (1):
+[
+  {
+    "id": "c89ec3d0-dcec-4f08-ac4a-54c0bd822ec2",
+    "user_id": "7158fc92-95a5-4e18-a9bc-4e986ad570db",
+    "name": "City General Hospita"
+  }
+]
+
+MEDICINES (1):
+[
+  {
+    "id": "42c390ae-0f47-4a70-9d22-2db040a9a984",
+    "medicine_name": "OOOO",
+    "status": "available",
+    "quantity": 400,
+    "hospital_id": "c89ec3d0-dcec-4f08-ac4a-54c0bd822ec2"
+  }
+]
+

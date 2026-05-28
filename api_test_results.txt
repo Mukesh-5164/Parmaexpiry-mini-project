@@ -1,0 +1,13 @@
+--- TESTING NGO API ENDPOINTS ---
+
+1. Testing getAvailableMedicines...
+✅ SUCCESS: [{"id":"42c390ae-0f47-4a70-9d22-2db040a9a984","hospital_id":"c89ec3d0-dcec-4f08-ac4a-54c0bd822ec2","
+
+2. Testing getNgoRequests...
+✅ SUCCESS: [{"id":"8be8046d-f0b8-47ce-acce-6a6127d7e3bd","ngo_id":"2c908143-94ad-45f5-95bb-701238222199","medic
+
+3. Testing getInterests...
+✅ SUCCESS: []
+
+4. Testing getNotifications...
+✅ SUCCESS: []

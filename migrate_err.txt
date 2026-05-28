@@ -1,0 +1,23 @@
+﻿[dotenv@17.3.1] injecting env (3) from .env -- tip: ΓÜÖ∩╕Å  write to custom object with { processEnv: myObject }
+≡ƒöä Running MedCycle pipeline migration...
+
+Γ£à Tables created: pickup_routes, warehouse_inventory, distribution_camps, beneficiary_records, audit_log
+node : Γ¥î Migration 
+failed: invalid input 
+syntax for type uuid: "2"
+At line:1 char:1
++ node 
+migrate_pipeline.js 2>&1 
+| Out-File -Encoding utf8 
+migrate_err.t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo        
+      : NotSpecified: (Γ  
+  ¥î Migration f... typ   
+ e uuid: "2":String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 

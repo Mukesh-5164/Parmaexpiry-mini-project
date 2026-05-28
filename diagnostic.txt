@@ -1,0 +1,18 @@
+--- DATABASE DIAGNOSTIC START ---
+✅ Table 'users' exists. Count: 2
+   Columns: id, email, password_hash, role, created_at
+✅ Table 'hospitals' exists. Count: 1
+   Columns: id, user_id, name, address, latitude, longitude, contact_number, csr_credits, created_at
+✅ Table 'ngos' exists. Count: 1
+   Columns: id, user_id, name, address, latitude, longitude, contact_number, specialization, created_at
+✅ Table 'medicines' exists. Count: 1
+   Columns: id, hospital_id, medicine_name, batch_number, manufacture_date, expiry_date, quantity, unit_type, tablets_per_strip, status, created_at
+✅ Table 'requests' exists. Count: 2
+   Columns: id, ngo_id, medicine_name, requested_quantity, fulfilled_quantity, status, created_at
+✅ Table 'ngo_interests' exists. Count: 0
+   Columns: id, ngo_id, medicine_name, threshold_quantity, created_at
+✅ Table 'notifications' exists. Count: 0
+   Columns: id, user_id, title, message, is_read, created_at
+✅ Table 'allocations' exists. Count: 0
+   Columns: id, request_id, medicine_id, allocated_quantity, status, created_at
+--- DIAGNOSTIC END ---

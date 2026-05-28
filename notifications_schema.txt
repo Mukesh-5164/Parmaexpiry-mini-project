@@ -1,0 +1,10 @@
+NOTIFICATIONS SCHEMA:
+created_at: timestamp with time zone
+id: uuid
+is_read: boolean
+message: text
+title: character varying
+user_id: uuid
+
+NOTIFICATIONS SAMPLE DATA:
+[]
